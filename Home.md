@@ -33,7 +33,7 @@ Phantom.js is a lightweight helper library designed specifically for Mirth Conne
 ## Key Features
 
 ✅ **Zero Dependencies** - Pure JavaScript, no external libraries  
-✅ **OIE Optimized** - Designed specifically for Oracle Integration Enterprise  
+✅ **OIE Optimized** - Designed specifically for OPEN INTEGRATION ENGINE
 ✅ **Comprehensive Testing** - 186 tests covering all operations  
 ✅ **Well Documented** - Complete documentation with examples  
 ✅ **Error Safe** - Consistent error handling throughout  
